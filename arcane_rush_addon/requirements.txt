@@ -1,0 +1,29 @@
+# Arcane Rush Addon Requirements
+
+# OpenCV for image detection
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# GUI for overlay
+PyQt5>=5.15.0
+# Alternative: tkinter (usually pre-installed with Python)
+
+# OCR for reading text
+pytesseract>=0.3.10
+# Note: Requires tesseract-ocr to be installed on system
+# Ubuntu/Debian: sudo apt-get install tesseract-ocr
+# macOS: brew install tesseract
+# Windows: Download from https://github.com/UB-Mannheim/tesseract/wiki
+
+# Web scraping for card database
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Image manipulation
+Pillow>=10.0.0
+
+# Screen capture
+mss>=9.0.1
+
+# Optional: For better performance
+# numba>=0.57.0
